@@ -22,7 +22,7 @@ public class Note {
 
     @ManyToOne
     @JoinColumn(name = "book_id", nullable = false)
-    private Long book;
+    private Book book;
 
     @Column(nullable = false, length = 2000)
     private String content;
